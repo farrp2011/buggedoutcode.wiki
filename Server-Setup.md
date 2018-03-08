@@ -20,8 +20,6 @@ Required software:
 - `nano /etc/php/7.0/apache2/php.ini`
      - [add this to the file]
 - `File_uploads = On`
-     - [Go to line 462. There it will say “display_errors = Off” change it to]
-- `display_errors = On`
      - [Press CTRL + o][Press CTRL + x]
 - `service apache2 restart`
 - Now we need to see the codes
