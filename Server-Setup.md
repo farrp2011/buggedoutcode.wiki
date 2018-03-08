@@ -1,6 +1,4 @@
-# Technology Needed in order the Website to be set up and perform Effectively
-
-##   AWS(Amazon Web Services)
+## Technology Needed in order the Website to be set up and perform Effectively
 Required software:
 - Ubuntu Server 16.04
 - SQLite3: 3.22.0
