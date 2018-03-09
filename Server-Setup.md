@@ -23,17 +23,17 @@ Required software:
      - [Press CTRL + o][Press CTRL + x]
 - `nano /etc/apache2/apache2.conf`
      - [you need to change this]
-- `<Directory /var/www/>
-        Options Indexes FollowSymLinks
-        AllowOverride None
-        Require all granted
+- `<Directory /var/www/>  
+        Options Indexes FollowSymLinks  
+        AllowOverride None  
+        Require all granted  
 </Directory>`
      - [to this...]
-- `<Directory /var/www/>`
-  `      Options Indexes FollowSymLinks`
-  `      AllowOverride All`
-  `      Require all granted`
-`</Directory>`
+- `<Directory /var/www/>  
+        Options Indexes FollowSymLinks  
+        AllowOverride All  
+        Require all granted  
+</Directory>`
 - `service apache2 restart`
 - Now we need to see the codes
 - `sqlite3 /var/www/user.DB`
