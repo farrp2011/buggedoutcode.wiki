@@ -29,11 +29,11 @@ Required software:
         Require all granted
 </Directory>`
      - [to this...]
-- `<Directory /var/www/>
-        Options Indexes FollowSymLinks
-        AllowOverride All
-        Require all granted
-</Directory>`
+- `<Directory /var/www/>`
+  `      Options Indexes FollowSymLinks`
+  `      AllowOverride All`
+  `      Require all granted`
+`</Directory>`
 - `service apache2 restart`
 - Now we need to see the codes
 - `sqlite3 /var/www/user.DB`
